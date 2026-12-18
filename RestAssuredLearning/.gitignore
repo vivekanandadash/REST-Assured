@@ -1,0 +1,25 @@
+
+# Maven
+target/
+
+# Test reports
+test-output/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Eclipse workspace
+.metadata/
