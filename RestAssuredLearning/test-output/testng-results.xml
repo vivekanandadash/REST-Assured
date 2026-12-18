@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T10:29:13 IST" name="Default suite" finished-at="2026-12-18T10:29:16 IST" duration-ms="3078">
+    <groups>
+    </groups>
+    <test started-at="2026-12-18T10:29:13 IST" name="Default test" finished-at="2026-12-18T10:29:16 IST" duration-ms="3078">
+      <class name="day1.HttpRequests">
+        <test-method signature="getUsers()[pri:1, instance:day1.HttpRequests@4550bb58]" started-at="2026-12-18T10:29:13 IST" name="getUsers" finished-at="2026-12-18T10:29:15 IST" duration-ms="2066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUsers -->
+        <test-method signature="createUser()[pri:2, instance:day1.HttpRequests@4550bb58]" started-at="2026-12-18T10:29:15 IST" name="createUser" finished-at="2026-12-18T10:29:16 IST" duration-ms="491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method signature="updateUser()[pri:3, instance:day1.HttpRequests@4550bb58]" started-at="2026-12-18T10:29:16 IST" name="updateUser" finished-at="2026-12-18T10:29:16 IST" depends-on-methods="day1.HttpRequests.createUser" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+        <test-method signature="deleteUser()[pri:4, instance:day1.HttpRequests@4550bb58]" started-at="2026-12-18T10:29:16 IST" name="deleteUser" finished-at="2026-12-18T10:29:16 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+      </class> <!-- day1.HttpRequests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
