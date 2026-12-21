@@ -1,0 +1,10 @@
+{
+"name": "charlie Mungar",
+"age": 39,
+"email": "charliem@example.com",
+"course":[
+	"Computer Science and engineering", 
+	"Data Science"
+         ],
+"grade": "o"
+}
