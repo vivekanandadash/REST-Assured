@@ -22,6 +22,7 @@ public class HttpRequests {
 	
 	int id;
 	
+//	Get the users Data
 	@Test (priority=1)
 	void getUsers() {
 		
@@ -37,7 +38,7 @@ public class HttpRequests {
 		
 		
 	}
-	
+//	post the users Data
 	@Test(priority = 2)
 	void createUser()
 	{
@@ -58,7 +59,7 @@ public class HttpRequests {
 //		.log().all();
 		
 	}
-	
+//	update the users Data
 	@Test(priority = 3 ,dependsOnMethods = {"createUser"})
 	void updateUser()
 	{
@@ -79,7 +80,7 @@ public class HttpRequests {
 		.log().all();
 		
 	}
-	
+//	Delete users Data
 	@Test(priority = 4)
 	 void deleteUser() {
 		 
